@@ -625,10 +625,6 @@ infoVote.innerHTML = `
 
     playBtn.onclick = () => openPlayer(item);
 
-    // autofocus diretto sul player (senza cornice)
-    setTimeout(() => {{
-      iframe.focus();
-    }}, 300);
 
     
     if(push) {{
@@ -652,28 +648,39 @@ infoVote.innerHTML = `
 
 function openPlayer(item, push=true) {{
     infoCard.style.display = 'none';
-    overlay.style.display='flex';
+    overlay.style.display = 'flex';
+
     let link = item.link;
-    if(item.type==='tv') {{
+
+    if(item.type === 'tv') {{
         let season = parseInt(seasonSelect.value) || 1;
         let episode = parseInt(episodeSelect.value) || 1;
+
         link = `https://vixsrc.to/tv/${{item.id}}/${{season}}/${{episode}}?lang=it`;
+
         lastEpisodes[item.id] = {{ season, episode }};
         localStorage.setItem("lastEpisodes", JSON.stringify(lastEpisodes));
-
     }} else {{
         link = `https://vixsrc.to/movie/${{item.id}}/?lang=it`;
     }}
-    
 
-    const a = document.createElement("a");
-    a.href = link;
-    a.target = "_self";
-    a.rel = "noreferrer";
-    a.referrerPolicy = "no-referrer";
-    document.body.appendChild(a);
-    a.click();
+    iframe.onload = () => {{
+        setTimeout(() => {{
+            iframe.contentWindow.focus();
+            iframe.focus();
+        }}, 500);
+    }};
+
+    iframe.src = link;
+
+    if(push) {{
+        history.pushState(
+            {{page:"player", itemId:item.id}},
+            "",
+            "#player-" + item.id
+        );
     }}
+}}
 
 function closePlayer(push=true) {{
     overlay.style.display='none';
