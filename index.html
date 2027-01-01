@@ -413,7 +413,7 @@ function openInfo(item, push=true) {
     currentItem = item;
     infoCard.style.display='block';
     const sfondo = item.backdrop || item.poster;
-    infoCard.style.backgroundImage = `linear-gradient(to right, rgba(20,20,20,0.85) 30%, rgba(20,20,20,0.4) 70%), url('${sfondo}')`;
+    infoCard.style.backgroundImage = `linear-gradient(to right, rgba(20,20,20,0.55) 30%, rgba(20,20,20,0.15) 70%), url('${sfondo}')`;
     infoCard.style.backgroundColor = "rgba(20,20,20,0.85)";
     infoTitle.textContent = item.title;
     // autofocus sul tasto "Guarda"
