@@ -896,12 +896,37 @@ def main():
     except FileNotFoundError:
         old_entries = []
 
+    # Indice dei titoli già salvati: evita nuove richieste a TMDB
+    old_by_key = {
+        (str(e.get("id")), e.get("type")): e
+        for e in old_entries
+    }
+
     # Ciclo sulle sorgenti VIX
     for type_, url in SRC_URLS.items():
         data = fetch_list(url)
         ids = extract_ids(data)
 
         for idx, tmdb_id in enumerate(ids):
+
+            # Controlla se il titolo è già nell'archivio
+            existing = old_by_key.get((str(tmdb_id), type_))
+
+            if existing:
+                existing.setdefault("backdrop", "")
+                entries.append(existing)
+
+                # Mantiene le ultime novità nella sezione iniziale
+                if idx < 10:
+                    latest_entries += (
+                        f"<img class='poster' src='{existing.get('poster', '')}' "
+                        f"alt='{existing.get('title', '')}' "
+                        f"title='{existing.get('title', '')}'>\n"
+                    )
+
+                continue
+
+            # Solo i titoli nuovi vengono richiesti a TMDB
             try:
                 info = tmdb_get(api_key, type_, tmdb_id)
             except:
@@ -986,10 +1011,15 @@ def main():
     # Lista finale: prima i nuovi, poi i vecchi che non sono nuovi
     all_entries = entries.copy()  # nuovi in cima
 
-    new_ids = {e["id"] for e in entries}
+    new_keys = {
+        (str(e.get("id")), e.get("type"))
+        for e in entries
+    }
 
     for e in old_entries:
-        if e["id"] not in new_ids:
+        key = (str(e.get("id")), e.get("type"))
+
+        if key not in new_keys:
             e.setdefault("backdrop", "")
             all_entries.append(e)
 
