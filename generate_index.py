@@ -648,11 +648,11 @@ infoVote.innerHTML = `
 
 function openPlayer(item, push=true) {{
     infoCard.style.display = 'none';
-    overlay.style.display = 'flex';
+    overlay.style.display='flex';
 
     let link = item.link;
 
-    if(item.type === 'tv') {{
+    if(item.type==='tv') {{
         let season = parseInt(seasonSelect.value) || 1;
         let episode = parseInt(episodeSelect.value) || 1;
 
@@ -664,22 +664,13 @@ function openPlayer(item, push=true) {{
         link = `https://vixsrc.to/movie/${{item.id}}/?lang=it`;
     }}
 
-    iframe.onload = () => {{
-        setTimeout(() => {{
-            iframe.contentWindow.focus();
-            iframe.focus();
-        }}, 500);
-    }};
-
-    iframe.src = link;
-
-    if(push) {{
-        history.pushState(
-            {{page:"player", itemId:item.id}},
-            "",
-            "#player-" + item.id
-        );
-    }}
+    const a = document.createElement("a");
+    a.href = link;
+    a.target = "_self";
+    a.rel = "noreferrer";
+    a.referrerPolicy = "no-referrer";
+    document.body.appendChild(a);
+    a.click();
 }}
 
 function closePlayer(push=true) {{
