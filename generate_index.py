@@ -25,6 +25,7 @@ SRC_URLS = {
 }
 TMDB_BASE = "https://api.themoviedb.org/3/{type}/{id}"
 TMDB_IMAGE_BASE = "https://image.tmdb.org/t/p/w780"
+TMDB_BACKDROP_BASE = "https://image.tmdb.org/t/p/w1280"
 VIX_LINK_MOVIE = "https://vixsrc.to/movie/{}/?"
 OUTPUT_HTML = "index.html"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; script/1.0)"}
@@ -480,7 +481,8 @@ function showLatest(){{
 function openInfo(item, push=true) {{
     currentItem = item;
     infoCard.style.display='block';
-    infoCard.style.backgroundImage = `linear-gradient(to right, rgba(20,20,20,0.85) 30%, rgba(20,20,20,0.4) 70%), url('${{item.poster}}')`;
+    const sfondo = item.backdrop || item.poster;
+    infoCard.style.backgroundImage = `linear-gradient(to right, rgba(20,20,20,0.85) 30%, rgba(20,20,20,0.4) 70%), url('${sfondo}')`;
     infoCard.style.backgroundColor = "rgba(20,20,20,0.85)";
     infoTitle.textContent = item.title;
     // autofocus sul tasto "Guarda"
@@ -909,6 +911,7 @@ def main():
 
             title = info.get("title") or info.get("name") or f"ID {tmdb_id}"
             poster = TMDB_IMAGE_BASE + info["poster_path"] if info.get("poster_path") else ""
+            backdrop = TMDB_BACKDROP_BASE + info["backdrop_path"] if info.get("backdrop_path") else ""
             genres = [g["name"] for g in info.get("genres", [])]
             vote = info.get("vote_average", 0)
             overview = info.get("overview", "")
@@ -958,6 +961,7 @@ def main():
                 "id": str(tmdb_id),
                 "title": title,
                 "poster": poster,
+                "backdrop": backdrop,
                 "genres": genres,
                 "vote": vote,
                 "overview": overview,
@@ -981,8 +985,12 @@ def main():
 
     # Lista finale: prima i nuovi, poi i vecchi che non sono nuovi
     all_entries = entries.copy()  # nuovi in cima
+
+    new_ids = {e["id"] for e in entries}
+
     for e in old_entries:
-        if e["id"] not in [n["id"] for n in entries]:
+        if e["id"] not in new_ids:
+            e.setdefault("backdrop", "")
             all_entries.append(e)
 
 
