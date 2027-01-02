@@ -1,5 +1,37 @@
 [
   {
+    "id": "80373",
+    "title": "Totò contro il pirata nero",
+    "poster": "https://image.tmdb.org/t/p/w780/v2Dyey4ZHf4lWWsrTeCdhG4AE1j.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/gUgge2zuDmt9kW8HXvlsLv773Ho.jpg",
+    "genres": [
+      "Commedia"
+    ],
+    "vote": 6.4,
+    "overview": "Nei Caraibi c'è spazio anche per il ladruncolo Totò che, per sfuggire alle guardie, si nasconde in un barile che viene issato su un vascello di pirati. Qui Totò sta per essere impiccato, ma si salva perchè con una calamita a forma di spada aiuta i corsari contro una nave spagnola. Poi il Pirata Nero dà l'assalto al palazzo del governatore e cattura la figlia, ma Totò la salva.",
+    "link": "https://vixsrc.to/movie/80373/?",
+    "type": "movie",
+    "pegi": "",
+    "seasons": 0,
+    "episodes": {},
+    "duration": 93,
+    "year": "1964",
+    "cast": [
+      "Totò",
+      "Mario Petri",
+      "Maria Grazia Spina",
+      "Aldo Giuffrè",
+      "Mario Castellani",
+      "Pietro Carloni",
+      "Giacomo Furia",
+      "Franco Ressel",
+      "Romano Giomini"
+    ],
+    "directors": [
+      "Fernando Cerchio"
+    ]
+  },
+  {
     "id": "28041",
     "title": "La ragazza che sapeva troppo",
     "poster": "https://image.tmdb.org/t/p/w780/8rYjp6BEuwePd3YDi8YqQ2hAP0U.jpg",
@@ -84855,6 +84887,87 @@
     ]
   },
   {
+    "id": "11863",
+    "title": "Jade",
+    "poster": "https://image.tmdb.org/t/p/w780/8KWiZKDYpAgh8n27lanvTuDquyX.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/k19u7EVyMqhfQrH9KMlyCNbnvBZ.jpg",
+    "genres": [
+      "Thriller",
+      "Crime",
+      "Mistero"
+    ],
+    "vote": 5.498,
+    "overview": "David Corelli, un ambizioso sostituto procuratore distrettuale di San Francisco, è a un ricevimento a casa del suo collega Matt, importante avvocato, e della moglie Trina, psicologa. Improvvisamente viene chiamato sulla scena di un omicidio, nella casa di un noto miliardario. Svolgendo le indagini, David si rende conto che Trina è tra i primi sospettati.",
+    "link": "https://vixsrc.to/movie/11863/?",
+    "type": "movie",
+    "pegi": "PEGI 16",
+    "seasons": 0,
+    "episodes": {},
+    "duration": 96,
+    "year": "1995",
+    "cast": [
+      "David Caruso",
+      "Linda Fiorentino",
+      "Chazz Palminteri",
+      "Richard Crenna",
+      "Michael Biehn",
+      "Donna Murphy",
+      "Ken King",
+      "Holt McCallany",
+      "David Hunt",
+      "Angie Everhart",
+      "Kevin Tighe",
+      "Robin Thomas",
+      "Jay Jacobus",
+      "Victoria Smith",
+      "Drew Snyder",
+      "Bud Bostwick",
+      "Darryl Chan",
+      "Graham Cowley",
+      "Nellie Cravens",
+      "Ron Ulstad",
+      "Allen Gebhardt",
+      "Garrett Griffin",
+      "Julian Hill",
+      "Buddy Joe Hooker",
+      "Bobby Bass",
+      "Sandy Berumen",
+      "Dick Ziker",
+      "Arthur Johnson",
+      "Paul Schlotfeldt",
+      "Rene Charles LaPrevotte",
+      "John Anthony Loftus",
+      "Tom Walsh",
+      "Howard Weathersby",
+      "Kevin Whitfield",
+      "John Wyman",
+      "Mini Mehra",
+      "Nicholas Tarvid",
+      "Harold Morrison",
+      "William Piletic",
+      "Olimpia Saravia",
+      "Tina J. Spangler",
+      "Isaac Spivey",
+      "Kenneth Tigar",
+      "Bill Toliver",
+      "James Edward Veurink",
+      "Victor Wong",
+      "Ron Yuan",
+      "Peter Duchin",
+      "Mary Christina Brown",
+      "Richard Conti",
+      "Bob Dini",
+      "Trent Hopkins",
+      "Jeff Scott",
+      "Mark Shiva",
+      "Victor Talmadge",
+      "Erick Vinther"
+    ],
+    "directors": [
+      "William Friedkin"
+    ]
+  },
+  {
     "id": "11834",
     "title": "Jabberwocky",
     "poster": "https://image.tmdb.org/t/p/w780/kprcqmFxWPU45L1ZnMXO5yPPMVA.jpg",
@@ -154743,6 +154856,45 @@
     ]
   },
   {
+    "id": "20558",
+    "title": "Scooby-Doo! e la mummia maledetta",
+    "poster": "https://image.tmdb.org/t/p/w780/m5ExdD4nFdPXmfoFpqfmOJ9cfzQ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/85z4NC6FzMQJBGlFqq8qQ2QByD4.jpg",
+    "genres": [
+      "Mistero",
+      "Animazione",
+      "Famiglia",
+      "Avventura",
+      "Commedia",
+      "Fantasy"
+    ],
+    "vote": 7.402,
+    "overview": "La banda fugge dalle loro mummie mentre si svelano antichi misteri. Attenti all'antica maledizione del faraone..",
+    "link": "https://vixsrc.to/movie/20558/?",
+    "type": "movie",
+    "pegi": "PEGI 6",
+    "seasons": 0,
+    "episodes": {},
+    "duration": 75,
+    "year": "2005",
+    "cast": [
+      "Casey Kasem",
+      "Frank Welker",
+      "Mindy Cohn",
+      "Grey DeLisle",
+      "Christine Baranski",
+      "Ajay Naidu",
+      "Ron Perlman",
+      "Jeremy Piven",
+      "Wynton Marsalis",
+      "עודד פהר",
+      "Virginia Madsen"
+    ],
+    "directors": [
+      "Joe Sichta"
+    ]
+  },
+  {
     "id": "9899",
     "title": "The Producers - Una gaia commedia neonazista",
     "poster": "https://image.tmdb.org/t/p/w780/xomTXhaGeB2nHJCKU37gCvL82hc.jpg",
@@ -181741,6 +181893,35 @@
     ],
     "directors": [
       "Doug Liman"
+    ]
+  },
+  {
+    "id": "39312",
+    "title": "Restrepo - Inferno in Afghanistan",
+    "poster": "https://image.tmdb.org/t/p/w780/wpVnwOrIonLF7S0lsnYPw2DelAZ.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/9G38qGg7T0qIjfl5OxyQnypB9Y4.jpg",
+    "genres": [
+      "Guerra",
+      "Documentario"
+    ],
+    "vote": 7.23,
+    "overview": "Il giornalista Junger e il fotoreporter Hetherington hanno trascorso un anno in Afghanistan insieme al Secondo plotone, 503rd Infantry Regiment, 173rd Airborne Brigade Combat Team, dell'Esercito degli Stati Uniti, documentandone fedelmente la vita quotidiana in uno sperduto avamposto nella valle di Korengal.",
+    "link": "https://vixsrc.to/movie/39312/?",
+    "type": "movie",
+    "pegi": "",
+    "seasons": 0,
+    "episodes": {},
+    "duration": 93,
+    "year": "2010",
+    "cast": [
+      "Juan \"Doc\" Restrepo",
+      "Dan Kearney",
+      "LaMonta Caldwell",
+      "Aron Hijar"
+    ],
+    "directors": [
+      "Tim Hetherington",
+      "Sebastian Junger"
     ]
   },
   {
@@ -856152,6 +856333,41 @@
     "directors": [
       "Alon Zingman"
     ]
+  },
+  {
+    "id": "59375",
+    "title": "Liv e Maddie: California Style",
+    "poster": "https://image.tmdb.org/t/p/w780/6H8lAnq2HGZduv9Gjt2O9dy3Xte.jpg",
+    "backdrop": "https://image.tmdb.org/t/p/w1280/qeVvoP9ZggSD14zIIrNWxteNzYb.jpg",
+    "genres": [
+      "Commedia",
+      "Famiglia",
+      "Dramma"
+    ],
+    "vote": 8.0,
+    "overview": "La serie parla delle avventure quotidiane di due gemelle, e della loro famiglia, uguali d'aspetto ma molto diverse di carattere: la prima Liv, attrice di Hollywood che dopo quattro anni vissuti lì con la zia recitando nel telefilm Sing It Loud, torna dalla famiglia in Wisconsin, nella cittadina di Stevens Point, Maddie, invece è il suo opposto, la classica ragazza della porta a fianco, sportiva, intraprendente, anche un po' maschiaccio e una fenomenale giocatrice di basket, capitano della squadra femminile della scuola. Quando Liv fa il suo ritorno, a complicarle la vita adolescenziale ci sono anche i fratelli e genitori che lavorano entrambi nella loro scuola.",
+    "link": "",
+    "type": "tv",
+    "pegi": "",
+    "seasons": 4,
+    "episodes": {
+      "1": 21,
+      "2": 24,
+      "3": 20,
+      "4": 15
+    },
+    "duration": 24,
+    "year": "2013",
+    "cast": [
+      "Dove Cameron",
+      "Joey Bragg",
+      "Tenzing Norgay Trainor",
+      "Kali Rocha",
+      "Emmy Mattingly",
+      "Shelby Wulfert",
+      "Lauren Lindsey Donzis"
+    ],
+    "directors": []
   },
   {
     "id": "47035",
